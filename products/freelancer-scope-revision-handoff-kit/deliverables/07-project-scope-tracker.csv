@@ -1,0 +1,4 @@
+Project,Client,Deliverable ID,Deliverable,In Scope,Acceptance Criteria,Owner,Target Date,Status,Review Rounds Included,Review Rounds Used,Change Request ID,Estimated Fee,Currency,Dependencies,Approval Reference,Notes
+[Project name],[Client],D-01,[Deliverable],Yes,[Observable acceptance criteria],[Owner],[YYYY-MM-DD],Not started,1,0,,0,USD,[Dependency],[Reference],
+[Project name],[Client],D-02,[Deliverable],Yes,[Observable acceptance criteria],[Owner],[YYYY-MM-DD],Not started,1,0,,0,USD,[Dependency],[Reference],
+[Project name],[Client],D-03,[Deliverable],No,[Reason excluded],[Owner],[YYYY-MM-DD],Excluded,0,0,,0,USD,None,None,[Out of scope]
