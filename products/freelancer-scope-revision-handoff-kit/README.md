@@ -1,64 +1,74 @@
 # Freelancer Scope, Revision & Client Handoff Kit
 
 **Release:** 1.0.0  
-**Product type:** Editable business templates and operating checklists  
-**Suggested list price:** USD 39  
-**Build category:** Zero-cost  
-**Status:** Initial release candidate
+**Status:** Commercial release candidate — final external validation pending  
+**Suggested list price:** USD 39 (not market-validated)  
+**Build category:** Zero-cost; no paid API or integration required
 
-## What this product helps with
+## Product promise
 
-This kit helps independent freelancers and small service providers define project deliverables, document assumptions, manage change requests, set revision boundaries, and close projects with a consistent handoff process.
+A practical toolkit for independent service providers to define project deliverables, agree acceptance criteria, manage scope changes, set revision expectations, and close projects with a consistent handoff process.
 
-It is designed to reduce ambiguity between a service provider and a client. It does not guarantee that a client will accept a scope, pay an invoice, or avoid disputes.
+It is designed to improve clarity and traceability. It does not guarantee payment, prevent disputes, or replace a properly drafted agreement.
 
-## Intended buyer
+## Intended buyers
 
-- Freelance designers and developers
+- Freelance developers and designers
 - Independent consultants
 - Copywriters and content specialists
 - Small creative and technical service providers
-- Solo operators who deliver work against project agreements
+- Solo operators delivering project-based services
 
-## Package contents
+## Repository source assets
 
-### Deliverables
-1. `deliverables/01-scope-of-work-template.md` — reusable statement-of-work template.
-2. `deliverables/02-change-request-form.md` — controlled change-request form.
-3. `deliverables/03-revision-policy-template.md` — plain-language revision policy template.
-4. `deliverables/04-client-onboarding-checklist.md` — kickoff and access checklist.
-5. `deliverables/05-project-handoff-checklist.md` — delivery and closeout checklist.
-6. `deliverables/06-client-email-swipe-file.md` — adaptable client communication examples.
-7. `deliverables/07-project-scope-tracker.csv` — spreadsheet-compatible tracker.
-8. `deliverables/08-quick-start-guide.md` — practical setup and use guide.
-
-### Storefront and release assets
+- `deliverables/01-scope-of-work-template.md`
+- `deliverables/02-change-request-form.md`
+- `deliverables/03-revision-policy-template.md`
+- `deliverables/04-client-onboarding-checklist.md`
+- `deliverables/05-project-handoff-checklist.md`
+- `deliverables/06-client-email-swipe-file.md`
+- `deliverables/07-project-scope-tracker.csv`
+- `deliverables/08-quick-start-guide.md`
 - `storefront/gumroad-product-copy.md`
 - `storefront/preview-and-cover-brief.md`
 - `quality-assurance/release-checklist.md`
 - `LICENSE.md`
 
+## Commercial package formats
+
+The formatted release package is supplied separately as `Freelancer-Scope-Revision-Handoff-Kit-v1.0.0.zip`. It contains:
+- Editable DOCX template pack with six business templates and ten client email drafts.
+- XLSX project tracker with Deliverables and Summary worksheets, formulas, status dropdowns, conditional formatting, and a chart.
+- CSV starter tracker.
+- Printable PDF quick-start guide.
+- PNG cover artwork.
+- Gumroad listing copy, preview plan, license, README, and QA report.
+
+The downloadable archive is a generated delivery artifact; the binary DOCX/XLSX/PDF/PNG files are not currently committed to this repository. The Markdown and CSV source templates remain available here.
+
 ## Quick start
 
 1. Read the quick-start guide.
-2. Duplicate the scope-of-work template for a new client.
-3. Complete deliverables, exclusions, assumptions, milestones, dependencies, and acceptance criteria.
-4. Agree the revision process before work begins.
-5. Record out-of-scope requests with the change-request form.
-6. Use the handoff checklist before closing the project.
+2. Duplicate the SOW for each client and assign a version.
+3. Define each deliverable and its observable acceptance criteria.
+4. Agree revision rounds, feedback windows, dependencies, milestones, and payment terms.
+5. Record scope changes with a numbered change request.
+6. Use the handoff checklist before closeout.
 
-## Customization
+## Spreadsheet behavior
 
-Replace all bracketed placeholders such as `[Client name]` and `[Due date]`. Remove sections that do not apply. Define objective acceptance criteria for each deliverable. Ensure the final scope and payment terms are agreed in writing by the relevant parties.
+The XLSX release includes sample rows. Replace them with real project data. The Summary worksheet uses formulas referencing the Deliverables worksheet. Dropdowns are configured for status and in-scope values on rows 2–501. The workbook does not send reminders or connect to external services.
 
-## Important limitations
+## Customization and legal limitations
 
-- This is a general business-operations toolkit, not a contract or legal opinion.
-- The templates are not jurisdiction-specific and have not been reviewed by a lawyer.
-- Payment terms, intellectual-property ownership, confidentiality, privacy, cancellation, liability, and dispute-resolution clauses should be reviewed for the applicable jurisdiction and project.
-- Email examples are drafts and should be adapted to the actual client relationship.
-- The CSV tracker is a starter tracker; it does not send reminders or connect to external project-management tools.
+Replace bracketed placeholders, remove irrelevant sections, and align the templates with the governing agreement. Payment, IP ownership, confidentiality, privacy, cancellation, liability, and dispute-resolution terms may require jurisdiction-specific review. These materials are general business-operation templates, not legal advice or jurisdiction-specific contracts.
 
-## Release quality
+## Release gates still open
 
-See `quality-assurance/release-checklist.md`. Before commercial publication, export the Markdown files to polished PDF/DOCX formats, inspect the rendered pages, and test the CSV in a spreadsheet application.
+- Visual inspection in Microsoft Word / LibreOffice and Excel / LibreOffice Calc.
+- PDF page-by-page visual inspection.
+- ZIP extraction test on a separate device or location.
+- Target-buyer usability test.
+- Publisher details and support contact completion.
+- Legal and storefront policy review.
+- Pricing and demand validation.

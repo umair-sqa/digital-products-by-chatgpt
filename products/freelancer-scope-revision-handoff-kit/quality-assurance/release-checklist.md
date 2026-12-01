@@ -1,39 +1,40 @@
-# Product Release QA Checklist
+# Commercial Release QA — 1.0.0
 
-## Content completeness
+## Build and content verification
 
-- [x] Product README identifies the buyer, purpose, files, setup, and limitations.
-- [x] SOW template covers deliverables, acceptance, exclusions, assumptions, milestones, fees, changes, and handoff.
-- [x] Change request form captures request details and impact assessment.
-- [x] Revision policy distinguishes corrections from out-of-scope preference changes.
-- [x] Onboarding checklist covers scope, people, inputs, access, and readiness.
-- [x] Handoff checklist covers deliverable verification, secure access transfer, and closeout.
-- [x] Email swipe file includes 10 adaptable messages.
-- [x] CSV tracker includes example rows and relevant fields.
-- [x] Storefront copy describes only included assets.
-- [x] Legal and operational limitations are disclosed.
+- [x] Product README includes audience, purpose, contents, usage, and limitations.
+- [x] SOW includes deliverables, acceptance criteria, exclusions, assumptions, milestones, fees, change control, and handoff.
+- [x] Change request captures requested change, impact, options, decision, and authorization.
+- [x] Revision policy distinguishes corrections against acceptance criteria from preference changes.
+- [x] Onboarding checklist covers commercial alignment, people, inputs, access, and readiness.
+- [x] Handoff checklist covers verification, secure access transfer, open items, and closeout.
+- [x] Email swipe file contains 10 adaptable client messages.
+- [x] XLSX workbook generated with Deliverables and Summary sheets.
+- [x] Summary formulas, chart, dropdown validation, and conditional formatting configured.
+- [x] CSV starter tracker generated with consistent columns.
+- [x] Printable quick-start PDF generated.
+- [x] PNG cover artwork generated.
+- [x] Storefront listing and preview plan generated.
+- [x] License and disclaimer included.
+- [x] Workbook reopened programmatically; expected sheet names, formulas, validation rules, and column count verified.
+- [x] ZIP archive generated with all 10 package files and compression enabled.
 
-## Technical checks
+## External checks required before public sale
 
-- [x] Files use plain UTF-8 text / CSV.
-- [x] Filenames are numbered and predictable.
-- [x] CSV uses a header row and consistent column count.
-- [x] No external links or paid integrations are required to use the templates.
-- [x] No credentials or personal client data are embedded.
-
-## Checks still required before commercial publishing
-
-- [ ] Open the CSV in Excel, Google Sheets, or LibreOffice Calc and verify column parsing.
-- [ ] Render Markdown files to PDF/DOCX and visually inspect pagination and formatting.
-- [ ] Proofread exported files after rendering.
-- [ ] Create actual cover and preview image assets.
-- [ ] Create a ZIP archive and test extraction on a second location/device.
-- [ ] Ask at least one target freelancer to complete a sample project workflow and record usability feedback.
-- [ ] Review product copy and license terms before publication.
+- [ ] Open DOCX in Word or LibreOffice; inspect tables, page breaks, headers, footers, and placeholders.
+- [ ] Open XLSX in Excel or LibreOffice Calc; verify formulas, dropdowns, chart rendering, and date/currency formats.
+- [ ] Inspect every PDF page at normal zoom and print scale.
+- [ ] Extract the ZIP on a separate device/location and open each file.
+- [ ] Replace publisher name and optional support contact in the license.
+- [ ] Conduct a target-freelancer usability test and record findings.
+- [ ] Review license, disclaimers, and any contract-related language for intended jurisdictions.
+- [ ] Validate buyer demand and pricing; USD 39 is only a starting hypothesis.
 
 ## Known limitations
 
-- This initial repository release contains Markdown and CSV source files, not finished designed PDFs or DOCX files.
-- No independent buyer usability test has been performed.
 - No legal review has been performed.
-- Suggested pricing is a hypothesis, not validated willingness-to-pay data.
+- No independent buyer usability test has been performed.
+- No market validation or sales performance is claimed.
+- No integrations, reminders, e-signatures, invoicing, or automated client communications are included.
+- The tracker is a local spreadsheet, not a project-management platform.
+- The ZIP is generated as a delivery artifact and is not committed as a binary file in this repository.

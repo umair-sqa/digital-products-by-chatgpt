@@ -1,29 +1,36 @@
 # Digital Products by ChatGPT
 
-A catalogue of practical, ready-to-use digital products. Each product lives in its own folder and includes the deliverables, usage instructions, quality checks, and storefront assets needed for distribution.
+A catalogue of practical digital products, built with a **zero-cost-first** production policy.
 
-## Production principles
+## Production standards
 
-- **Zero-cost first:** prioritize products that can be created, used, and delivered without paid APIs, subscriptions, or paid software.
-- **Buyer-ready:** ship working templates and useful documentation, not placeholder outlines.
-- **Transparent claims:** do not describe a template as legally reviewed, guaranteed to increase revenue, or independently market-tested unless that has actually happened.
-- **Quality assurance:** validate formulas, links, file structure, examples, and instructions before release.
-- **Independent packaging:** each product folder should be capable of being packaged as a standalone download.
+- Build actual usable deliverables—not empty folders or placeholder outlines.
+- Prefer formats buyers can edit with commonly available software.
+- Avoid paid API, subscription, or hosting dependencies wherever possible.
+- Include clear setup instructions, sample data, limitations, and licensing.
+- Run functional checks and disclose anything not independently validated.
+- Keep each product self-contained and independently packageable.
 
 ## Product catalogue
 
-| Product | Status | Target price | Folder |
+| Product | Build status | Suggested price | Folder |
 |---|---|---:|---|
-| Freelancer Scope, Revision & Client Handoff Kit | Initial build | $39 | [products/freelancer-scope-revision-handoff-kit](products/freelancer-scope-revision-handoff-kit/) |
+| Freelancer Scope, Revision & Client Handoff Kit | Commercial release candidate 1.0.0 | USD 39* | [Open product folder](products/freelancer-scope-revision-handoff-kit/) |
 
-## Folder convention
+*Suggested price is a hypothesis, not validated willingness-to-pay data.
 
-Each product should contain:
-- `README.md` — overview, intended buyer, contents, and setup.
-- `deliverables/` — actual editable product files.
-- `storefront/` — product description, tags, preview copy, and pricing.
-- `quality-assurance/` — release checklist and known limitations.
+## Product folder standard
 
-## Licensing and use
+- `README.md` — product overview, contents, buyer, instructions, and limitations.
+- `deliverables/` — editable source templates and working files.
+- `storefront/` — listing copy, keywords, and preview guidance.
+- `quality-assurance/` — verification results and remaining release gates.
+- `LICENSE.md` — product-specific usage terms.
 
-Product-specific license terms are included in each product folder. Buyers should review and adapt templates for their jurisdiction, business model, and client arrangements. These materials are operational templates, not legal advice.
+## Commercial release policy
+
+A product is not marked fully launch-verified until its exported files have been visually inspected in target applications, a clean archive has been extraction-tested, and representative target users have tested the workflow. Legal review and market validation must never be implied unless performed.
+
+## Licensing and disclaimers
+
+Product-specific terms apply. Buyers should adapt templates to their jurisdiction, business model, and client arrangements. General operational templates are not legal advice.

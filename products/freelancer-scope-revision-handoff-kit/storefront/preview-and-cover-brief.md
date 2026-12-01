@@ -1,34 +1,25 @@
-# Storefront Preview & Cover Brief
+# Storefront Preview Assets
 
-## Cover concept
+## Included cover
 
-**Title:** Freelancer Scope, Revision & Client Handoff Kit  
-**Subtitle:** Editable templates to define scope, manage changes, and close projects cleanly
+The commercial package includes `cover.png`, a 1600 × 1200 cover graphic using the product's navy and teal visual identity.
 
-## Visual direction
+## Recommended listing gallery
 
-- Clean professional business-tool aesthetic.
-- Light background with dark navy typography and one restrained accent color.
-- Use a simple workflow motif: Scope → Review → Change → Handoff.
-- Avoid legal imagery such as gavels, courtrooms, or claims of legal protection.
-- Ensure title is legible at small thumbnail size.
+1. Cover — product name and four-stage workflow.
+2. SOW preview — deliverables and acceptance criteria.
+3. Change request preview — impact assessment and approval record.
+4. Spreadsheet preview — Summary and Deliverables worksheets.
+5. Handoff preview — closeout checklist and inventory.
+6. Contents slide — exact files and formats supplied.
 
-## Suggested preview slides / images
-
-1. **Product overview:** all included assets and file formats.
-2. **SOW preview:** deliverables, acceptance criteria, and exclusions.
-3. **Change request preview:** impact assessment and approval record.
-4. **Revision process:** feedback, included rounds, and change-control flow.
-5. **Handoff checklist:** delivery, documentation, access, and closeout.
-6. **What you receive:** exact file list and software-neutral formats.
-
-## Thumbnail copy
+## Thumbnail message
 
 **Clear scope. Controlled changes. Clean handoff.**
 
 ## Accuracy requirements
 
-- Show only files actually included in the release.
-- Do not display fake testimonials, sales counts, or customer logos.
-- Do not claim the product is legally approved or guarantees protection from scope creep.
-- Clearly disclose that the templates require customization.
+- Display only assets included in the package.
+- Do not add fake testimonials, sales counts, customer logos, or fabricated screenshots.
+- Do not claim legal approval or guaranteed protection from scope creep.
+- Clearly state that the templates require customization.
